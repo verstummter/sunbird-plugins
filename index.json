@@ -1,0 +1,26 @@
+[
+  {
+    "name": "music-controls",
+    "description": "Spotify, Jellyfin or Cider controls and lyrics above your account, like MusicControls",
+    "platform": "desktop",
+    "format": "wasm",
+    "url": "https://raw.githubusercontent.com/verstummter/music-controls/main/music-controls.wasm",
+    "version": "0.3.3"
+  },
+  {
+    "name": "notification-volume",
+    "description": "Save your ears and set a separate volume for notifications and in-app sounds",
+    "platform": "desktop",
+    "format": "wasm",
+    "url": "https://raw.githubusercontent.com/verstummter/notification-volume/main/notification-volume.wasm",
+    "version": "0.4.1"
+  },
+  {
+    "name": "quick-reply",
+    "description": "Reply to messages from the keyboard with Ctrl+Up and Ctrl+Down, like QuickReply",
+    "platform": "desktop",
+    "format": "wasm",
+    "url": "https://raw.githubusercontent.com/verstummter/quick-reply/main/quick-reply.wasm",
+    "version": "0.2.2"
+  }
+]
