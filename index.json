@@ -1,5 +1,13 @@
 [
   {
+    "name": "clip-upload",
+    "description": "Send an MP4 as a Discord clip with /clip, like ClipUpload",
+    "platform": "desktop",
+    "format": "wasm",
+    "url": "https://raw.githubusercontent.com/verstummter/clip-upload/main/clip-upload.wasm",
+    "version": "0.1.0"
+  },
+  {
     "name": "music-controls",
     "description": "Spotify, Jellyfin or Cider controls and lyrics above your account, like MusicControls",
     "platform": "desktop",

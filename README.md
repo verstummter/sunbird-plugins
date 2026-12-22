@@ -2,6 +2,7 @@
 
 verstummter's [Sunbird](https://github.com/sunbird-tools/sunbird) plugins as a plugin repository:
 
+- [clip-upload](https://github.com/verstummter/clip-upload)
 - [music-controls](https://github.com/verstummter/music-controls)
 - [notification-volume](https://github.com/verstummter/notification-volume)
 - [quick-reply](https://github.com/verstummter/quick-reply)
